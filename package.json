@@ -1,0 +1,31 @@
+{
+  "name": "wa-monitoring-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.15.0"
+  },
+  "scripts": {
+    "start": "node dist/src/cli.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-isolation=none test/*.test.ts",
+    "lint": "eslint src test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "security": "npm audit --audit-level=high"
+  },
+  "dependencies": {
+    "baileys": "7.2.1",
+    "openai": "7.72.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.0.0",
+    "eslint": "10.16.0",
+    "prettier": "3.7.4",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

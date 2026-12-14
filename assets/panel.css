@@ -1,0 +1,269 @@
+:root {
+  color-scheme: light;
+  --ink: #404040;
+  --muted: #666;
+  --rule: #e7e7e7;
+  --link: #006e86;
+  font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 1.7;
+}
+a {
+  color: var(--link);
+  text-underline-offset: 0.18em;
+}
+button,
+input {
+  font: inherit;
+}
+button,
+.file-picker {
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: var(--ink);
+  padding: 0.4rem 0.8rem;
+}
+button:hover,
+.file-picker:hover {
+  border-color: var(--link);
+  color: var(--link);
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+:focus-visible {
+  outline: 2px solid #0085a1;
+  outline-offset: 4px;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+.intro {
+  position: relative;
+  background: #222 linear-gradient(#0009, #0007);
+  background-image: linear-gradient(#0009, #0007), url("encabezado.jpg");
+  background-position:
+    center,
+    center 49%;
+  background-size: cover;
+  color: #fff;
+}
+.intro nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 4vw, 2.25rem);
+}
+.intro a,
+.intro button {
+  color: inherit;
+  text-decoration: none;
+}
+.intro a:hover,
+.intro button:hover {
+  text-decoration: underline;
+}
+.intro :focus-visible {
+  outline-color: #fff;
+}
+.site-name {
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+.nav-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem clamp(0.75rem, 2vw, 1.5rem);
+}
+.nav-links a,
+.nav-links button {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.nav-links button {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+.headline {
+  width: min(100% - 2rem, 52rem);
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+  text-align: center;
+}
+.headline h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.6rem);
+  overflow-wrap: anywhere;
+}
+.column {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem 4rem;
+}
+.report-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.report-list li + li {
+  border-top: 1px solid var(--rule);
+}
+.report-list a {
+  display: block;
+  padding: 1.15rem 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+.report-list a:hover h2,
+.report-list a:focus-visible h2 {
+  color: var(--link);
+}
+.report-list h2 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.25rem, 3vw, 1.625rem);
+  overflow-wrap: anywhere;
+}
+.post-meta {
+  margin: 0;
+  color: var(--muted);
+  font:
+    italic 1.075rem/1.45 Georgia,
+    "Times New Roman",
+    serif;
+}
+.upload,
+.downloads {
+  border-top: 1px solid var(--rule);
+  margin-top: 1.1rem;
+  padding-top: 1.15rem;
+  font-size: 0.875rem;
+}
+.upload summary {
+  width: fit-content;
+  color: var(--link);
+  cursor: pointer;
+}
+.upload form {
+  padding: 1rem 0 0;
+}
+.file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.file-picker {
+  display: inline-block;
+}
+.file-input:focus-visible + .file-picker {
+  outline: 2px solid #0085a1;
+  outline-offset: 4px;
+}
+.file-name,
+#estado {
+  margin: 0.45rem 0 0.85rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+#estado:empty {
+  display: none;
+}
+.back {
+  margin: 0 0 1.65rem;
+  font-size: 0.9rem;
+}
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.15rem;
+  margin-top: 2rem;
+}
+article {
+  overflow-wrap: anywhere;
+}
+article h2 {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+article h3 {
+  margin-top: 1.45rem;
+}
+article ul {
+  padding-left: 1.35rem;
+}
+article li + li {
+  margin-top: 0.4rem;
+}
+article code {
+  background: #f5f5f5;
+  padding: 0.1rem 0.2rem;
+  font-size: 0.82em;
+}
+article table {
+  border-collapse: collapse;
+  width: 100%;
+}
+article td,
+article th {
+  padding: 0.55rem;
+  text-align: left;
+  border-bottom: 1px solid var(--rule);
+}
+.login {
+  max-width: 26rem;
+}
+.login h2 {
+  margin: 0 0 1.25rem;
+}
+.login label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.login input {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  border: 1px solid #aaa;
+  border-radius: 0;
+  padding: 0.45rem;
+}
+.error {
+  color: #a52525;
+}
+@media (max-width: 550px) {
+  .intro nav {
+    flex-wrap: wrap;
+    row-gap: 0.45rem;
+    padding-block: 0.7rem;
+  }
+  .headline {
+    padding: 1.9rem 0 2.5rem;
+  }
+  .column {
+    padding-top: 1.45rem;
+  }
+}
